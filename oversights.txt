@@ -1,0 +1,15 @@
+can you expand upon the forum to include user profile pictures, aswell as a reply feature, edit feature.
+also add user profiles where users can add a bio, profile picture, and when visited you can see users threads, marketplace modules, and comments under others threads, and as an admin you can 
+when managing a plugin/updating it, allow the admin to view the code that is pending update and display that the module is pending an update on the Available Modules page. Also add the ability to remove the module, and let there be a setting to set the module as detected use at risk by the creator, or revert to a previous version. also Admin audit trail for approval/rejection. also add transaction history, author earnings, rating/reviews, and reporting of modules. when approving a module for update, show what changes were made (additions/removals of code).
+fix the Maintenance message not showing.
+in the module's specific module page, do not allow users to manage the module unless they are the owner of it. also add a discussion section where purchasers can make comments. also add a bug reporting feature for modules.
+allow for private messaging between users, and allow admins to see all private messages searchable in the admin panel.
+can you separate logs and error logs on a running bot but always display the bot started, connecting, client created, connected logs.
+can you fix the api.on events not properly working (i.e. "api.on('move', () => { api.log('moved'); });" not logging.
+can you fix bot start error Parse error for play.toClient: Read error for undefined : array size is abnormally large, not reading: 1634888543 on some websites
+remove the ability for users to set their own tags in settings.
+set bots per user, concurrent connections limits for users bots based on user privillage, i.e. normal 1, vip 3, admin infinite.
+add rate limiting to user password resets to once a day.
+add admin audit log.
+add item names in the hover data in the inventory.
+add the ability to download chat history, bot notes, users who were connected while bot was running
