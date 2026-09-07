@@ -1,4 +1,4 @@
-const roles = require('./roles')
+const roles = require('./roles');
 
 // The small, safe-to-show-anyone slice of a user that the UI badges them
 // with: their role ("User" / "Staff" / "Developer" / "Admin") and their
@@ -11,11 +11,11 @@ const roles = require('./roles')
 // between the mod tier and the developer/admin roles isn't theirs to care
 // about.
 function roleLabel(user) {
-  if (!user) return 'User'
-  if (user.role === 'admin') return 'Admin'
-  if (user.role === 'developer') return 'Developer'
-  if (user.status === 'mod') return 'Staff'
-  return 'User'
+  if (!user) { return 'User'; }
+  if (user.role === 'admin') { return 'Admin'; }
+  if (user.role === 'developer') { return 'Developer'; }
+  if (user.status === 'mod') { return 'Staff'; }
+  return 'User';
 }
 
 // A CSS modifier the stylesheet keys off (see .role-badge in panel.css).
